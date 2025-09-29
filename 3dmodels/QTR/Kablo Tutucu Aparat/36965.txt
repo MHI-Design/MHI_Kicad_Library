@@ -1,0 +1,10 @@
+﻿"Symbol";"Value";"Unit";
+"TraceParts.PartNumber";"90-15022021-060688";"";
+"REFERENCE";"36965";"";
+"TraceParts.PartTitle";"EMC multi cable shield clamp supports, screw assembly";"";
+"TraceParts.InstanceId";"90-15022021-060688EZCT2IG7MEFO35K6HCR1514RY";"";
+"SUPPLIER";"icotek GmbH & Co. KG";"";
+"DESIGN";"RLF x 03  / EMC multi cable shield clamp support, for 3 SKL clamps";"";
+"TRACEPARTS";"TRACEPARTS";"";
+"TraceParts.PartLanguage";"en";"";
+"TraceParts.PartVersion";"1.1.5";"";

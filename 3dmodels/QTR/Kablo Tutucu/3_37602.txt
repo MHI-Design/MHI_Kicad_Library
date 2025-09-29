@@ -1,0 +1,10 @@
+﻿"Symbol";"Value";"Unit";
+"TraceParts.PartNumber";"90-15022021-060509";"";
+"REFERENCE";"37602";"";
+"TraceParts.PartTitle";"EMC cable shield clamps, single";"";
+"TraceParts.InstanceId";"90-15022021-0605094SS902KPSK0KFC5FBJVJS8DM0";"";
+"SUPPLIER";"icotek GmbH & Co. KG";"";
+"DESIGN";"MSKL 8-18 / EMC cable shield clamp, ⌀ 8 - 18 mm";"";
+"TRACEPARTS";"TRACEPARTS";"";
+"TraceParts.PartLanguage";"en";"";
+"TraceParts.PartVersion";"1.1.8";"";

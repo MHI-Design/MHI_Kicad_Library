@@ -1,0 +1,187 @@
+(footprint "RFM210LH"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 2.2 -1 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "ecddf0af-37b9-4b1e-b6be-1b9932ae8873")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "RFM210LH"
+		(at 14.5 -2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "4b3e99bd-e3fe-4e9f-b756-6f7bcc578986")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 4 -3.4 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "db973024-e140-41a0-8062-c6737be21c3e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 4 -3.4 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "813ee01d-a2f7-4ebc-83ac-b84a59f1ed01")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 4 -3.4 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "01b575be-95b4-4a5d-af01-afc012a5032b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_rect
+		(start 0 0)
+		(end 10.2 2.7)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill none)
+		(layer "F.SilkS")
+		(uuid "f88dc9b3-c84b-4016-a67d-1db2131a2e54")
+	)
+	(fp_rect
+		(start 32.99 -0.03)
+		(end 43.19 2.67)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill none)
+		(layer "F.SilkS")
+		(uuid "4201725a-df8e-4d97-9fb2-5e626193ae03")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 14.5 -1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "7fad18f3-a58b-4b5d-a56c-7b9839efcd05")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 1.27 1.33 90)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "3cf37859-17cc-4b34-bda8-ee381cafebfe")
+	)
+	(pad "2" thru_hole circle
+		(at 3.81 1.33 90)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "5b6ef7a4-0fb4-4565-8f4a-f05cfd84de5a")
+	)
+	(pad "3" thru_hole circle
+		(at 6.35 1.33 90)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "afe76056-f298-48a1-be84-1ba246d51d98")
+	)
+	(pad "4" thru_hole circle
+		(at 8.89 1.33 90)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "52fdef26-de8e-421d-9cbf-85959b6bf61a")
+	)
+	(pad "5" thru_hole circle
+		(at 34.26 1.3 90)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "700640bc-b650-413d-b616-ffe1fd64f047")
+	)
+	(pad "6" thru_hole circle
+		(at 36.8 1.3 90)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "70f61285-1dc1-47df-bf5d-880556d89a84")
+	)
+	(pad "7" thru_hole circle
+		(at 39.34 1.3 90)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "a67e4ddc-ff47-4d4f-bd43-b44fd61c0987")
+	)
+	(pad "8" thru_hole circle
+		(at 41.88 1.3 90)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "50066c37-aeb1-429b-bc08-659bc7e26059")
+	)
+	(pad "9" thru_hole rect
+		(at -1.27 1.33 90)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "b68c5e1e-5944-4f34-ac63-46728a146595")
+	)
+	(model "${KICAD8_USER_3D_MODELS_DIR}/MHI_3D_Models/RF/User Library-RFM210LCF-433D_NoAnt.STEP"
+		(offset
+			(xyz 12.5 -2.5 4.5)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
+)

@@ -1,0 +1,19 @@
+{
+  "MultiLineText": "F",
+  "HeightCtrl": 2.0,
+  "FontComboBox": "UbuntuMono-B",
+  "LayerComboBox": "F.SilkS",
+  "CapLeftChoice": "[",
+  "CapRightChoice": "]",
+  "PaddingTopCtrl": 1.0,
+  "PaddingLeftCtrl": 1.5,
+  "PaddingRightCtrl": 1.5,
+  "PaddingBottomCtrl": 1.0,
+  "LineSpacingCtrl": 1.0,
+  "WidthCtrl": 2.0,
+  "AlignmentChoice": "Center",
+  "advancedCheckbox": false,
+  "inlineFormatTextbox": false,
+  "lineoverStyleChoice": "Rounded",
+  "lineoverThicknessCtrl": 10
+}
